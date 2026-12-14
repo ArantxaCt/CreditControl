@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "409206831291",
+    "project_id": "creditcontrol-6d70d",
+    "storage_bucket": "creditcontrol-6d70d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:409206831291:android:a0f337ac6bf8e9ccccd19e",
+        "android_client_info": {
+          "package_name": "com.example.creditcontrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB986X3HPkdhGIURujyGuxlf12pdi_WOso"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
